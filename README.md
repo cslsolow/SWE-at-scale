@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/SWE-at-Scale_logo.png" alt="SWE-at-Scale" width="760" />
+  <img src="assets/雪乃风代码精灵与SWE-at-Scale.png" alt="SWE-at-Scale" width="760" />
 
   <h1>🧪 SWE-at-Scale: Scalable Issue Synthesis from Historical Bug Fixes</h1>
 
